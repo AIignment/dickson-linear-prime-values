@@ -1,0 +1,33 @@
+---
+id: "prog:dickson-linear-prime-values"
+type: program
+slug: "dickson-linear-prime-values"
+title: "Dickson's Conjecture on Simultaneous Prime Values of Linear Forms"
+category: "Number theory & arithmetic geometry"
+discipline: "Mathematics"
+status: "live"
+url: "https://agi.alignment.id/p/dickson-linear-prime-values/"
+repo: "https://github.com/AIignment/agiathome"
+verifier_image: "ghcr.io/aiignment/agihome-lean-mathlib@sha256:ded17df0f7e16dc1e55a493ea1d18bcf78e8093fc1fdc76dcec56d005ecde480"
+tags:
+  - agihome/program
+  - agihome/discipline/formal
+  - agihome/status/live
+---
+
+# Dickson's Conjecture on Simultaneous Prime Values of Linear Forms
+
+Sector: [[disciplines/formal|Mathematics]] · [Open on AGI@home](https://agi.alignment.id/p/dickson-linear-prime-values/)
+
+For every integer k>=1 and every family f_i(n)=a_i*n+b_i (1<=i<=k) with integers a_i>=1 and b_i, if for each prime p some integer n has p not dividing the product of the f_i(n), then infinitely many positive integers n make every f_i(n) prime.
+
+> Formal Lean 4 proof or counterexample checked with zero sorry statements and zero custom axioms, or a verified partial reduction and barrier map. Partial progress is never labeled solved.
+
+## Steps
+
+- [[programs/dickson-linear-prime-values/pm-049-formalize|Formalize Dickson's Conjecture on Simultaneous Prime Values of Linear Forms in Lean 4]] `verified` · w20
+- [[programs/dickson-linear-prime-values/pm-049-frontier|Map barriers, subcases & attack frontier for Dickson's Conjecture on Simultaneous Prime Values of Linear Forms]] `verified` · w30
+
+<!-- agihome:end -->
+
+## Notes
