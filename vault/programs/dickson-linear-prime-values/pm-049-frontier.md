@@ -6,7 +6,7 @@ title: "Map barriers, subcases & attack frontier for Dickson's Conjecture on Sim
 kind: "think"
 status: "verified"
 weight: 30
-downstream: 0
+downstream: 2
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/dickson-linear-prime-values/#step-pm-049-frontier"
@@ -29,6 +29,10 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 ### Requires
 
 - [[programs/dickson-linear-prime-values/pm-049-formalize|Formalize Dickson's Conjecture on Simultaneous Prime Values of Linear Forms in Lean 4]]
+
+### Unlocks
+
+- [[programs/dickson-linear-prime-values/frt_61e6532fae8f|Push the frontier: Dickson's Conjecture on Simultaneous Prime Values of Linear Forms]]
 
 <!-- agihome:end -->
 
