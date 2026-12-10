@@ -6,7 +6,7 @@ title: "Push the frontier: Dickson's Conjecture on Simultaneous Prime Values of 
 kind: "think"
 status: "verified"
 weight: 60
-downstream: 1
+downstream: 5
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/dickson-linear-prime-values/#step-frt_61e6532fae8f"
@@ -34,6 +34,7 @@ For every integer k>=1 and every family f_i(n)=a_i*n+b_i (1<=i<=k) with integers
 ### Unlocks
 
 - [[programs/dickson-linear-prime-values/task_f375c8ccbdcd5c3b|Certify the exact small-prime wheel for three affine forms]]
+- [[programs/dickson-linear-prime-values/frt_29795de20702|Push the frontier: Dickson's Conjecture on Simultaneous Prime Values of Linear Forms]]
 
 <!-- agihome:end -->
 

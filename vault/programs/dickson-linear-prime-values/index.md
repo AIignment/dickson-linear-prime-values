@@ -29,6 +29,10 @@ For every integer k>=1 and every family f_i(n)=a_i*n+b_i (1<=i<=k) with integers
 - [[programs/dickson-linear-prime-values/pm-049-frontier|Map barriers, subcases & attack frontier for Dickson's Conjecture on Simultaneous Prime Values of Linear Forms]] `verified` · w30
 - [[programs/dickson-linear-prime-values/frt_61e6532fae8f|Push the frontier: Dickson's Conjecture on Simultaneous Prime Values of Linear Forms]] `verified` · w60
 - [[programs/dickson-linear-prime-values/task_f375c8ccbdcd5c3b|Certify the exact small-prime wheel for three affine forms]] `verified` · w10
+- [[programs/dickson-linear-prime-values/frt_29795de20702|Push the frontier: Dickson's Conjecture on Simultaneous Prime Values of Linear Forms]] `verified` · w60
+- [[programs/dickson-linear-prime-values/task_6d377ea529bf58e8|Quantify the effect of the wheel restriction on singular-series variance]] `verified` · w10
+- [[programs/dickson-linear-prime-values/task_9cf1831b5bc9fb38|Analyze the normalized wheel likelihood martingale]] `verified` · w10
+- [[programs/dickson-linear-prime-values/task_a8e92d71ef28e14b|Identify the limiting conditioned residue law and its support]] `verified` · w10
 
 <!-- agihome:end -->
 

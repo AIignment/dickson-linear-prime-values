@@ -6,7 +6,7 @@ title: "Formalize Dickson's Conjecture on Simultaneous Prime Values of Linear Fo
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 3
+downstream: 7
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/dickson-linear-prime-values/#step-pm-049-formalize"
@@ -30,6 +30,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Dickson
 
 - [[programs/dickson-linear-prime-values/pm-049-frontier|Map barriers, subcases & attack frontier for Dickson's Conjecture on Simultaneous Prime Values of Linear Forms]]
 - [[programs/dickson-linear-prime-values/frt_61e6532fae8f|Push the frontier: Dickson's Conjecture on Simultaneous Prime Values of Linear Forms]]
+- [[programs/dickson-linear-prime-values/frt_29795de20702|Push the frontier: Dickson's Conjecture on Simultaneous Prime Values of Linear Forms]]
 
 <!-- agihome:end -->
 

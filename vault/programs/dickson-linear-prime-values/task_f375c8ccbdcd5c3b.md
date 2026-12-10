@@ -6,7 +6,7 @@ title: "Certify the exact small-prime wheel for three affine forms"
 kind: "think"
 status: "verified"
 weight: 10
-downstream: 0
+downstream: 4
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/dickson-linear-prime-values/#step-task_f375c8ccbdcd5c3b"
@@ -29,6 +29,10 @@ Compute Δ and the exceptional residues for n, 2n+1, 4n+3, and enumerate all whe
 ### Requires
 
 - [[programs/dickson-linear-prime-values/frt_61e6532fae8f|Push the frontier: Dickson's Conjecture on Simultaneous Prime Values of Linear Forms]]
+
+### Unlocks
+
+- [[programs/dickson-linear-prime-values/frt_29795de20702|Push the frontier: Dickson's Conjecture on Simultaneous Prime Values of Linear Forms]]
 
 <!-- agihome:end -->
 
